@@ -1,0 +1,16 @@
+Compilation is Done
+
+============ Final Statistics ==============
+
+======== Result for tb_full_adder ==========
+TOTAL TESTCASES  : 8
+PASSED TESTCASES : 8
+FAILED TESTCASES : 0
+
+======== Result for tb_alu ==========
+TOTAL TESTCASES  : 16
+PASSED TESTCASES : 14
+FAILED TESTCASES : 2
+
+============== Final Summary ===============
+Total / Passed is 24 / 22

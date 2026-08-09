@@ -1,0 +1,10 @@
+Reading C:/intelFPGA/20.1/modelsim_ase/tcl/vsim/pref.tcl
+//  ModelSim SE-64 2020.4 Oct 13 2020
+//
+//  Loading work.tb_full_adder
+//  Loading work.full_adder
+# run -all
+# Total Passed Test Cases: 8 / 8
+# ** Note: $finish    : src/tb_full_adder.v(32)
+#    Time: 80 ns  Iteration: 0  Instance: /tb_full_adder
+# quit

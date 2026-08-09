@@ -1,0 +1,12 @@
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+Start time: 12:00:00 on Aug 09, 2026
+vlog src/full_adder.v src/tb_full_adder.v src/tb_alu.v 
+-- Compiling module full_adder
+-- Compiling module tb_full_adder
+-- Compiling module tb_alu
+
+Top level modules:
+	tb_full_adder
+	tb_alu
+End time: 12:00:02 on Aug 09, 2026, Elapsed time: 0:00:02
+Errors: 0, Warnings: 0
