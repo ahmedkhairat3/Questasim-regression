@@ -1,4 +1,4 @@
-# ModelSim / QuestaSim RTL Testbench Automation
+# ModelSim / QuestaSim Testbench Automation
 
 An automated Tcl-based regression testing framework for digital RTL designs using ModelSim / QuestaSim. 
 
