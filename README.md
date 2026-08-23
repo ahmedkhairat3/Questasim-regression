@@ -22,6 +22,7 @@ In digital design engineering, verifying hardware modules (like adders, ALUs, an
     ├── tb_full_adder.v    # Unit testbench example
     └── tb_alu.v           # Integration testbench example
 
+```
 ---
 ## Author
 
