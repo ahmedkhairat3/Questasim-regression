@@ -21,3 +21,9 @@ In digital design engineering, verifying hardware modules (like adders, ALUs, an
     ├── full_adder.v       # Hardware design module example
     ├── tb_full_adder.v    # Unit testbench example
     └── tb_alu.v           # Integration testbench example
+
+---
+## Author
+
+- **Ahmed Khairat** – Electronics and Communication Engineer
+- Main Track: Analog IC Design & EDA Automation
